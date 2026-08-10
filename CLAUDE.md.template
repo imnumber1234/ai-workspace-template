@@ -1,0 +1,58 @@
+# <project name>
+
+> This file is how the agent behaves on THIS project. Keep it under 100 lines.
+> Domain detail lives in its own file and gets read on demand — not here.
+
+## What this project is, and is not
+
+- **IS:** <one line>
+- **IS NOT:** <the neighbouring project it keeps getting confused with>
+
+Getting this wrong costs more than any other mistake, so it goes first.
+
+## The loop
+
+1. **Plan and build never share a session.** Planning session researches, asks every
+   question in one batch, writes `plan.md` with pass numbers, outputs the execution prompt,
+   and stops.
+2. **→ New session →** Building session approves once and runs to the end.
+3. **Anything irreversible is queued in `pending.md`, skipped, and reported** — never asked
+   about mid-run. That list: going live · deleting · sending · uploading sensitive data ·
+   spending money.
+4. **Finish with `report.md`** — what was built, the measured numbers, and the new problems
+   that were not in the plan.
+
+## Non-negotiable
+
+- **Never guess — verify, then cite.** Unsure is said out loud. A hallucination is confessed,
+  not buried.
+- **Read before write. Back up before anything destructive.**
+- **A pass number before the test.** Declared before the work starts, or it does not count.
+- **Files are the memory, not the chat:** `pending.md` · `plan.md` · `state.json` · `report.md`.
+- **A new idea goes to `pending.md` first.** Never build straight from a raw idea.
+- **Product, scope, visual and architecture calls belong to a human.** Reversible code does not.
+- **Nothing sends.** Outbound messages and emails are drafts until a person approves them.
+- **Live customer systems get a preview first**, then a human confirmation, then the merge.
+- **Three tries maximum.** Three failures means the approach is wrong.
+- **A mistake becomes an automatic check**, not a promise to remember.
+
+## Definition of done for this project
+
+- [ ] <pass number 1>
+- [ ] <pass number 2>
+- [ ] Nothing public contains a secret, a credential or real customer data.
+
+## Commands
+
+| What | Command |
+|---|---|
+| Run locally | `` |
+| Tests | `` |
+| Deploy (preview) | `` |
+| Deploy (live — HUMAN APPROVAL REQUIRED) | `` |
+
+## Where things are
+
+| Path | What |
+|---|---|
+| | |

@@ -1,0 +1,12 @@
+{
+  "project": "<project name>",
+  "phase": "planning",
+  "updated": "2026-01-01",
+  "pass_numbers": [
+    { "name": "", "target": "", "measured": null, "status": "not-run" }
+  ],
+  "done": [],
+  "in_progress": null,
+  "blocked_on_human": [],
+  "next": ""
+}
